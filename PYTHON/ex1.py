@@ -1,0 +1,6 @@
+print("hello world")
+print("hello python")
+print(256+56)
+print(56-75)
+print(85/25)
+print(56*898)
